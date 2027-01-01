@@ -1,0 +1,30 @@
+{
+  "name": "Forza Horizon 6",
+  "toggle_key": "END",
+  "deadzone_mm": 0.2,
+  "full_press_mm": 3.2,
+  "bindings": {
+    "W": "RT",
+    "S": "LT",
+    "A": "LS_LEFT",
+    "D": "LS_RIGHT",
+    "LEFT": "RS_LEFT",
+    "RIGHT": "RS_RIGHT",
+    "UP": "RS_UP",
+    "DOWN": "RS_DOWN",
+    "PGUP": "LS_UP",
+    "PGDN": "LS_DOWN",
+    "R": "Y",
+    "SPACE": "A",
+    "H": "R3",
+    "C": "DPAD_DOWN",
+    "V": "RB",
+    "P": "DPAD_UP",
+    "ESC": "START",
+    ",": "BACK",
+    "[": "DPAD_LEFT",
+    "]": "DPAD_RIGHT",
+    ";": "B",
+    "'": "X"
+  }
+}

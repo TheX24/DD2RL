@@ -1,0 +1,24 @@
+{
+  "name": "Driving",
+  "toggle_key": "END",
+  "deadzone_mm": 0.2,
+  "full_press_mm": 3.2,
+  "bindings": {
+    "W": "RT",
+    "S": "LT",
+    "A": "LS_LEFT",
+    "D": "LS_RIGHT",
+    "SPACE": "A",
+    "LSHIFT": "X",
+    "E": "B",
+    "R": "Y",
+    "Q": "LB",
+    "F": "RB",
+    "UP": "RS_UP",
+    "DOWN": "RS_DOWN",
+    "LEFT": "RS_LEFT",
+    "RIGHT": "RS_RIGHT",
+    "ESC": "START",
+    "TAB": "BACK"
+  }
+}

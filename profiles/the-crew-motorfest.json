@@ -1,0 +1,30 @@
+{
+  "name": "The Crew Motorfest",
+  "toggle_key": "END",
+  "deadzone_mm": 0.2,
+  "full_press_mm": 3.2,
+  "bindings": {
+    "W": "RT",
+    "S": "LT",
+    "A": "LS_LEFT",
+    "D": "LS_RIGHT",
+    "LEFT": "RS_LEFT",
+    "RIGHT": "RS_RIGHT",
+    "UP": "RS_UP",
+    "DOWN": "RS_DOWN",
+    "PGUP": "LS_UP",
+    "PGDN": "LS_DOWN",
+    "LSHIFT": "A",
+    "R": "Y",
+    "SPACE": "X",
+    "H": "L3",
+    "C": "DPAD_UP",
+    "V": "DPAD_RIGHT",
+    "P": "DPAD_LEFT",
+    "ESC": "START",
+    "F": "RS_DOWN",
+    ",": "BACK",
+    "Q": "LB",
+    "E": "RB"
+  }
+}

@@ -1,0 +1,9 @@
+# Lets the logged-in user run DD2RL without root.
+# Note: this also lets any program running as you read what you type on the keyboard.
+
+# Analog key travel (DrunkDeer's vendor HID interface)
+SUBSYSTEM=="hidraw", ATTRS{idVendor}=="352d", TAG+="uaccess"
+# The G75's key events, so mapped keys can be blocked while the controller is on
+SUBSYSTEM=="input", KERNEL=="event*", ATTRS{idVendor}=="352d", TAG+="uaccess"
+# Creating the virtual controller and the pass-through keyboard
+KERNEL=="uinput", SUBSYSTEM=="misc", TAG+="uaccess", OPTIONS+="static_node=uinput"

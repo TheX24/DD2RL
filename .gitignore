@@ -1,2 +1,2 @@
-DOCS.md
-dd2rl.json
+__pycache__/
+*.pyc
